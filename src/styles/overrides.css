@@ -1,0 +1,27 @@
+/* Override OnsenUI styles that may block scrolling */
+.onsen-page {
+  overflow: visible !important;
+  height: auto !important;
+}
+
+.page {
+  overflow: visible !important;
+  height: auto !important;
+}
+
+.content {
+  overflow: visible !important;
+  height: auto !important;
+}
+
+body {
+  overflow-y: auto !important;
+}
+
+html {
+  overflow-y: auto !important;
+}
+
+#app {
+  overflow: visible !important;
+}
